@@ -1,1 +1,5 @@
 .DS_Store
+
+# Private notes, kept on this machine only
+sessions/
+agenda-notes.md
