@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Georgia, serif">
+  <!-- DRAFT IMAGE: replace with a screenshot of a professor reading a turn-in beside its verified label, 1200×750 -->
+  <rect width="1200" height="750" fill="#fafaf8"/>
+  <rect x="0.5" y="0.5" width="1199" height="749" fill="none" stroke="#d4cfc8"/>
+  <rect width="1200" height="44" fill="#f0ede8"/>
+  <circle cx="24" cy="22" r="6" fill="#d4cfc8"/><circle cx="44" cy="22" r="6" fill="#d4cfc8"/><circle cx="64" cy="22" r="6" fill="#d4cfc8"/>
+  <rect x="200" y="11" width="800" height="22" rx="11" fill="#fafaf8" stroke="#d4cfc8"/>
+  <text x="600" y="27" font-family="Courier New, monospace" font-size="13" fill="#6b6560" text-anchor="middle">registry.provenancelabel.org/dashboard</text>
+  <text x="60" y="92" font-family="Courier New, monospace" font-size="13" fill="#c8481a">← Essay 2: Memory and evidence</text>
+  <text x="60" y="132" font-family="Courier New, monospace" font-size="22" fill="#1a1a1a">Avery Lin · turned in Oct 19, 9:04 PM · On time</text>
+  <!-- paper -->
+  <rect x="60" y="160" width="700" height="560" fill="#ffffff" stroke="#d4cfc8"/>
+  <text x="100" y="214" font-size="26" fill="#1a1a1a">What the river remembers</text>
+  <g fill="#d4cfc8">
+    <rect x="100" y="244" width="620" height="10" rx="2"/><rect x="100" y="266" width="600" height="10" rx="2"/>
+    <rect x="100" y="288" width="616" height="10" rx="2"/><rect x="100" y="310" width="420" height="10" rx="2"/>
+    <rect x="100" y="346" width="612" height="10" rx="2"/><rect x="100" y="368" width="590" height="10" rx="2"/>
+    <rect x="100" y="390" width="618" height="10" rx="2"/><rect x="100" y="412" width="500" height="10" rx="2"/>
+    <rect x="100" y="448" width="606" height="10" rx="2"/><rect x="100" y="470" width="620" height="10" rx="2"/>
+    <rect x="100" y="492" width="560" height="10" rx="2"/>
+    <rect x="100" y="528" width="616" height="10" rx="2"/><rect x="100" y="550" width="380" height="10" rx="2"/>
+  </g>
+  <text x="100" y="690" font-family="Courier New, monospace" font-size="11" fill="#6b6560">Frozen at turn in · SHA-256 3f9a…c21e</text>
+  <!-- label column -->
+  <rect x="800" y="160" width="340" height="44" fill="#1a1a1a"/>
+  <text x="816" y="188" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#fafaf8" letter-spacing="1">PROVENANCE LABEL</text>
+  <text x="1124" y="188" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#fafaf8" text-anchor="end">PL-000041</text>
+  <rect x="800" y="204" width="340" height="300" fill="#fafaf8" stroke="#d4cfc8"/>
+  <text x="816" y="250" font-family="Courier New, monospace" font-size="28" font-weight="bold" fill="#2d5016">91%</text>
+  <text x="1124" y="250" font-family="Courier New, monospace" font-size="28" font-weight="bold" fill="#1a1a1a" text-anchor="end">9%</text>
+  <text x="816" y="270" font-family="Courier New, monospace" font-size="11" fill="#6b6560">HUMAN</text>
+  <text x="1124" y="270" font-family="Courier New, monospace" font-size="11" fill="#6b6560" text-anchor="end">AI</text>
+  <rect x="816" y="282" width="308" height="9" rx="4" fill="#e8e3dc"/><rect x="816" y="282" width="280" height="9" rx="4" fill="#2d5016"/>
+  <g font-size="14" fill="#1a1a1a">
+    <text x="816" y="326">Typed</text><text x="1124" y="326" text-anchor="end" font-family="Courier New, monospace" font-size="13">87%</text>
+    <text x="816" y="350">Pasted · quoted</text><text x="1124" y="350" text-anchor="end" font-family="Courier New, monospace" font-size="13">4%</text>
+    <text x="816" y="374">Claude AI session</text><text x="1124" y="374" text-anchor="end" font-family="Courier New, monospace" font-size="13">9%</text>
+    <line x1="816" x2="1124" y1="392" y2="392" stroke="#f0ede8" stroke-width="2"/>
+    <text x="816" y="418">Writing time</text><text x="1124" y="418" text-anchor="end" font-family="Courier New, monospace" font-size="13">6 h 40 min</text>
+    <text x="816" y="442">Sessions</text><text x="1124" y="442" text-anchor="end" font-family="Courier New, monospace" font-size="13">9 over 17 days</text>
+    <text x="816" y="466">Pastes</text><text x="1124" y="466" text-anchor="end" font-family="Courier New, monospace" font-size="13">2 · quoted</text>
+  </g>
+  <rect x="800" y="520" width="340" height="44" fill="#e6f0e9" stroke="#2a7a4b"/>
+  <text x="970" y="548" font-family="Courier New, monospace" font-size="14" fill="#2a7a4b" text-anchor="middle">✓ Verified against the record</text>
+  <rect x="966" y="704" width="210" height="30" fill="#c8481a"/>
+  <text x="1071" y="724" font-family="Courier New, monospace" font-size="12" fill="#fafaf8" text-anchor="middle" letter-spacing="1">DRAFT · read.png</text>
+</svg>
