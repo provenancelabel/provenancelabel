@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Provenance Label — A nutrition label for AI-assisted content</title>
-    <meta name="description" content="Open standard for transparent disclosure of AI collaboration in creative work. Simple, honest, free.">
+    <meta name="description" content="An open standard for disclosing AI collaboration. Write in PL Writer and the label comes from the writing record, or label work made with any AI tool. Free forever.">
     <link rel="canonical" href="https://provenancelabel.org/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Provenance Label">
@@ -29,6 +29,40 @@
     <meta name="twitter:description" content="An open standard for disclosing how much of a piece came from a human and how much from AI. Transparency over perfection.">
     <meta name="twitter:image" content="https://provenancelabel.org/graphics/og-home.png">
     <link rel="stylesheet" href="shared.css">
+    <style>
+        .paths { display: grid; grid-template-columns: 3fr 2fr; border: 1px solid var(--gray-mid); margin: 0 0 56px; }
+        .path { display: block; padding: 28px; text-decoration: none; color: var(--black); transition: background 0.12s; }
+        .path + .path { border-left: 1px solid var(--gray-mid); }
+        .path:hover { background: var(--accent-light); color: var(--black); }
+        .path-main { border-top: 4px solid var(--accent); }
+        .path-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+        .path h3 { margin: 0 0 8px; font-size: 20px; }
+        .path p { font-size: 15px; color: var(--gray-dark); margin: 0 0 14px; line-height: 1.5; }
+        .path-go { font-family: var(--mono); font-size: 12px; }
+
+        .classroom { margin: 0 0 56px; }
+        .classroom h2 { font-size: 30px; font-weight: normal; letter-spacing: normal; text-transform: none; color: var(--black); line-height: 1.25; max-width: 640px; margin-top: 4px; }
+        .classroom-lede { font-size: 18px; line-height: 1.5; max-width: 640px; margin-bottom: 24px; }
+        .classroom-note { font-family: var(--mono); font-size: 12px; color: var(--gray-dark); margin-top: 12px; }
+        .who { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--gray-mid); }
+        .who a { display: block; padding: 24px; border-right: 1px solid var(--gray-mid); text-decoration: none; color: var(--black); transition: background 0.12s; }
+        .who a:last-child { border-right: none; }
+        .who a:hover { background: var(--accent-light); color: var(--black); }
+        .who-title { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+        .who p { font-size: 15px; color: var(--gray-dark); margin: 0 0 12px; line-height: 1.5; }
+        .who-go { font-family: var(--mono); font-size: 12px; color: var(--black); }
+
+        #any-tool, #generate { scroll-margin-top: 80px; }
+
+        @media (max-width: 700px) {
+            .paths { grid-template-columns: 1fr; }
+            .path + .path { border-left: none; border-top: 1px solid var(--gray-mid); }
+            .classroom h2 { font-size: 24px; }
+            .who { grid-template-columns: 1fr; }
+            .who a { border-right: none; border-bottom: 1px solid var(--gray-mid); }
+            .who a:last-child { border-bottom: none; }
+        }
+    </style>
 </head>
 <body>
 
@@ -47,16 +81,55 @@
             <div class="hero-content">
                 <img src="/graphics/pl-logo-circle-boarder.png" alt="Provenance Label" class="hero-mark">
                 <div class="hero-eyebrow">Open Standard · v1.2 · Free Forever</div>
-                <h1>A nutrition label for AI-assisted content</h1>
-                <p class="hero-sub">Transparency over perfection. If you made it with AI, show your work.</p>
+                <h1>A nutrition label for AI-assisted writing</h1>
+                <p class="hero-sub">Write in PL Writer, and the label comes from what actually happened: what you typed, what you pasted, and what came from your AI. Anyone can check it.</p>
                 <div class="hero-actions">
-                    <a href="/join" class="btn">Join the Registry</a>
-                    <a href="#generate" class="btn btn-ghost">Generate a Label →</a>
+                    <a href="/writer" class="btn">Meet PL Writer</a>
+                    <a href="#any-tool" class="btn btn-ghost">Label work made anywhere →</a>
                 </div>
             </div>
-            <a href="https://registry.provenancelabel.org/PL-000001" target="_blank" rel="noopener" class="hero-label">
-                <img src="https://registry.provenancelabel.org/PL-000001/label.png" alt="Provenance Label PL-000001 — Shelton Davis, Human 75% / AI 25%, Claude">
+            <a href="/writer" class="hero-label">
+                <img src="/writer/img/label.svg" alt="A PL Writer label: 91% human, 9% AI, with where the text came from and how long it took to write.">
             </a>
+        </section>
+
+        <div class="paths">
+            <a href="/writer" class="path path-main">
+                <div class="path-kicker">Recorded · PL Writer</div>
+                <h3>Write here, and the label writes itself</h3>
+                <p>PL Writer keeps a record of every edit as it happens. Bring your own AI (Claude today, others on the way) and its text is marked as AI automatically. When you're done, the record becomes a label anyone can check.</p>
+                <span class="path-go">How PL Writer works →</span>
+            </a>
+            <a href="#any-tool" class="path">
+                <div class="path-kicker">Self-reported · any AI tool</div>
+                <h3>Already made it somewhere else?</h3>
+                <p>Copy one prompt into any AI at the end of a session. It estimates the split, you review and approve, and the label goes on your post, README or artist statement.</p>
+                <span class="path-go">Generate a label →</span>
+            </a>
+        </div>
+
+        <section class="classroom">
+            <div class="hero-eyebrow">For classrooms</div>
+            <h2>We aren't detecting after it's written. We're there at the writing.</h2>
+            <p class="classroom-lede">AI detectors guess at a finished essay and hand back a probability. PL Writer records the writing as it happens, so a student can use AI in the open and a professor reads what actually happened, not a score.</p>
+            <div class="who">
+                <a href="/writer#students">
+                    <div class="who-title">Students</div>
+                    <p>Show your work, not just your answer. Use AI openly and get credit for what's yours.</p>
+                    <span class="who-go">For students →</span>
+                </a>
+                <a href="/writer#educators">
+                    <div class="who-title">Educators</div>
+                    <p>See how an assignment was written, without AI detectors or surveillance.</p>
+                    <span class="who-go">For educators →</span>
+                </a>
+                <a href="/writer#parents">
+                    <div class="who-title">Parents</div>
+                    <p>Understand how your student's writing came together, and talk about AI with something real in front of you.</p>
+                    <span class="who-go">For parents →</span>
+                </a>
+            </div>
+            <p class="classroom-note">Class pilots start in 2027.</p>
         </section>
 
         <div class="philosophy">
@@ -76,7 +149,9 @@
 
         <hr class="section-divider">
 
-        <h2>How to use it</h2>
+        <section id="any-tool">
+        <h2>Label work made with any AI</h2>
+        <p>No PL Writer, no account: the open standard works with any AI tool. The numbers are your AI's honest estimate, approved by you.</p>
         <div class="steps">
             <div class="step">
                 <div class="step-num"></div>
@@ -107,8 +182,7 @@
                 </div>
             </div>
         </div>
-
-        <hr class="section-divider">
+        </section>
 
         <section id="generate">
             <h2>Generate Your Label</h2>
@@ -224,7 +298,11 @@ note: Original creator provided concept and compositing. AI generated base image
                 <p>No. It assumes AI collaboration can be valuable when disclosed honestly.</p>
             </div>
             <div class="faq-item">
-                <h3>How does the AI calculate percentages?</h3>
+                <h3>What's the difference between a PL Writer label and a self-reported one?</h3>
+                <p>A PL Writer label is measured from the writing record: every keystroke, paste and piece of AI text, as it happened. A self-reported label is your AI's estimate of the session, approved by you. Both use the same open format, and both are honest disclosure. The PL Writer one just has the receipts.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How does the AI calculate percentages in a self-reported label?</h3>
                 <p>It tracks who initiated content, who made decisions, who edited, and what percentage of final output came from each contributor. It's an estimate — your approval is the final step.</p>
             </div>
             <div class="faq-item">
@@ -241,7 +319,7 @@ note: Original creator provided concept and compositing. AI generated base image
             </div>
             <div class="faq-item">
                 <h3>Can Provenance Labels be faked?</h3>
-                <p>Yes, like any self-disclosure system. It relies on creator integrity. Your reputation is on the line.</p>
+                <p>Self-reported labels, yes, like any self-disclosure system. They rely on creator integrity, and your reputation is on the line. PL Writer labels are much harder to fake because they come from the writing record, though not impossible: someone could retype AI text by hand. See <a href="/writer">what PL Writer doesn't do</a>.</p>
             </div>
             <div class="faq-item">
                 <h3>Does this protect against plagiarism?</h3>
@@ -262,7 +340,8 @@ note: Original creator provided concept and compositing. AI generated base image
             </p>
 
             <h3>What's next</h3>
-            <p>The label format is done and free forever — that's the whole open standard, and it works today with any AI tool, no account needed. Registration, permanent public records, and badges are member features built on top of it. A Google Docs integration to make disclosure easier to capture in the moment is in early prototype; broader AI-tool support will follow demand, not the other way around.</p>
+            <p>The label format is done and free forever — that's the whole open standard, and it works today with any AI tool, no account needed. Registration, permanent public records, and badges are member features built on top of it.</p>
+            <p><a href="/writer">PL Writer</a> is where the work is now: a writing space that records how a piece was written, so the label is measured rather than estimated. It works with Claude today, with other AIs on the way, and class pilots start in 2027.</p>
             <p>This gets built in the open, one real user at a time. If you try it, <a href="mailto:shelton@empathylab.io">tell me what's missing</a>.</p>
 
             <h3>This site's Provenance Label</h3>
