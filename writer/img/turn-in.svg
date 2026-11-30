@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Georgia, serif">
+  <!-- DRAFT IMAGE: replace with a screenshot of a student's assignment document in PL Writer, after Turn in, 1200×750 -->
+  <rect width="1200" height="750" fill="#fafaf8"/>
+  <rect x="0.5" y="0.5" width="1199" height="749" fill="none" stroke="#d4cfc8"/>
+  <rect width="1200" height="44" fill="#f0ede8"/>
+  <circle cx="24" cy="22" r="6" fill="#d4cfc8"/><circle cx="44" cy="22" r="6" fill="#d4cfc8"/><circle cx="64" cy="22" r="6" fill="#d4cfc8"/>
+  <rect x="200" y="11" width="800" height="22" rx="11" fill="#fafaf8" stroke="#d4cfc8"/>
+  <text x="600" y="27" font-family="Courier New, monospace" font-size="13" fill="#6b6560" text-anchor="middle">writer.provenancelabel.org</text>
+  <line x1="0" y1="96" x2="1200" y2="96" stroke="#d4cfc8"/>
+  <text x="32" y="76" font-family="Courier New, monospace" font-size="14" font-weight="bold" letter-spacing="1.5" fill="#1a1a1a">PL WRITER</text>
+  <text x="840" y="77" font-family="Courier New, monospace" font-size="13" fill="#2a7a4b">✓ Turned in · PL-000041</text>
+  <rect x="1060" y="58" width="112" height="28" fill="none" stroke="#1a1a1a"/>
+  <text x="1116" y="77" font-family="Courier New, monospace" font-size="12" fill="#1a1a1a" text-anchor="middle" letter-spacing="1">TURN IN AGAIN</text>
+  <!-- instructions box -->
+  <rect x="190" y="128" width="820" height="150" fill="#f0e6e0"/>
+  <rect x="190" y="128" width="4" height="150" fill="#c8481a"/>
+  <text x="216" y="160" font-family="Courier New, monospace" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#c8481a">EDU 710 · RESEARCH WRITING  ·  FROM PROF. EXAMPLE</text>
+  <text x="216" y="194" font-size="20" fill="#1a1a1a">Essay 2: Memory and evidence</text>
+  <text x="216" y="224" font-size="15" fill="#6b6560">1,200–1,500 words. Use at least two quoted sources. You may use AI to</text>
+  <text x="216" y="246" font-size="15" fill="#6b6560">talk through ideas. Due Oct 20, 11:59 PM.</text>
+  <!-- doc -->
+  <text x="190" y="334" font-size="32" fill="#1a1a1a">What the river remembers</text>
+  <g fill="#d4cfc8">
+    <rect x="190" y="366" width="810" height="11" rx="2"/><rect x="190" y="392" width="790" height="11" rx="2"/>
+    <rect x="190" y="418" width="806" height="11" rx="2"/><rect x="190" y="444" width="520" height="11" rx="2"/>
+    <rect x="190" y="488" width="800" height="11" rx="2"/><rect x="190" y="514" width="770" height="11" rx="2"/>
+    <rect x="190" y="540" width="640" height="11" rx="2"/>
+  </g>
+  <text x="190" y="612" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Changes after turning in aren't included. Turn in again to send a newer version.</text>
+  <rect x="976" y="704" width="200" height="30" fill="#c8481a"/>
+  <text x="1076" y="724" font-family="Courier New, monospace" font-size="12" fill="#fafaf8" text-anchor="middle" letter-spacing="1">DRAFT · turn-in.png</text>
+</svg>

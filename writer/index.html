@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WD9E1JFW5M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WD9E1JFW5M');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PL Writer — Provenance Label</title>
+    <meta name="description" content="PL Writer is a writing space that records how a piece was written, edit by edit, and turns that record into a Provenance Label. For students, educators and parents.">
+    <link rel="stylesheet" href="../shared.css">
+    <style>
+        .w-hero { padding: 8px 0 40px; }
+        .w-hero h1 { font-size: 44px; max-width: 640px; margin-bottom: 20px; }
+        .w-hero .hero-sub { max-width: 600px; }
+        .made-with { font-family: var(--mono); font-size: 12px; margin: 20px 0 0; }
+        .made-with a { color: var(--gray-dark); }
+        .made-with a:hover { color: var(--black); }
+
+        .shot { margin: 28px 0 36px; }
+        .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--gray-mid); }
+        .shot figcaption { font-family: var(--mono); font-size: 12px; color: var(--gray-dark); margin-top: 10px; line-height: 1.6; }
+        .shot-wide { margin-left: -80px; margin-right: -80px; }
+        @media (max-width: 920px) { .shot-wide { margin-left: 0; margin-right: 0; } }
+
+        .who { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--gray-mid); margin: 8px 0 0; }
+        .who a { display: block; padding: 24px; border-right: 1px solid var(--gray-mid); text-decoration: none; color: var(--black); transition: background 0.12s; }
+        .who a:last-child { border-right: none; }
+        .who a:hover { background: var(--accent-light); color: var(--black); }
+        .who-title { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+        .who p { font-size: 15px; color: var(--gray-dark); margin: 0 0 12px; line-height: 1.5; }
+        .who-go { font-family: var(--mono); font-size: 12px; color: var(--black); }
+
+        .label-row { display: grid; grid-template-columns: 1fr 280px; gap: 40px; align-items: start; margin: 24px 0 8px; }
+        .label-row img { width: 100%; height: auto; display: block; border: 1px solid var(--gray-mid); }
+        .label-row figcaption { font-family: var(--mono); font-size: 12px; color: var(--gray-dark); margin-top: 10px; }
+        .facts { list-style: none; margin: 0; }
+        .facts li { padding: 14px 0; border-bottom: 1px solid var(--gray-light); font-size: 15px; color: var(--gray-dark); line-height: 1.5; }
+        .facts li:first-child { padding-top: 0; }
+        .facts li:last-child { border-bottom: none; }
+        .facts strong { display: block; font-family: var(--mono); font-size: 13px; color: var(--black); margin-bottom: 2px; }
+
+        .aud { scroll-margin-top: 80px; }
+        .aud-head { display: flex; align-items: baseline; gap: 14px; margin: 0 0 6px; }
+        .aud-head h2 { margin: 0; }
+        .aud-lede { font-size: 20px; line-height: 1.45; margin-bottom: 20px; max-width: 620px; }
+
+        .limits { border: 1px solid var(--gray-mid); margin: 20px 0 8px; }
+        .limits div { display: grid; grid-template-columns: 200px 1fr; gap: 20px; padding: 18px 22px; border-bottom: 1px solid var(--gray-light); }
+        .limits div:last-child { border-bottom: none; }
+        .limits dt { font-family: var(--mono); font-size: 13px; color: var(--black); }
+        .limits dd { font-size: 15px; color: var(--gray-dark); line-height: 1.5; }
+
+        .cta-band { border: 1px solid var(--black); padding: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 8px; }
+        .cta-band h3 { margin: 0 0 8px; font-size: 15px; }
+        .cta-band p { font-size: 15px; color: var(--gray-dark); margin: 0 0 18px; line-height: 1.5; }
+
+        @media (max-width: 700px) {
+            .w-hero h1 { font-size: 30px; }
+            .who { grid-template-columns: 1fr; }
+            .who a { border-right: none; border-bottom: 1px solid var(--gray-mid); }
+            .who a:last-child { border-bottom: none; }
+            .label-row { grid-template-columns: 1fr; }
+            .label-row figure { max-width: 300px; }
+            .limits div { grid-template-columns: 1fr; gap: 4px; }
+            .cta-band { grid-template-columns: 1fr; padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo"><img src="/graphics/pl-logo-circle-boarder.png" alt="" class="logo-mark">PROVENANCE LABEL</a>
+        <a href="/writer" class="active">PL Writer</a>
+        <a href="/spec">Spec</a>
+        <a href="/start">Get Started</a>
+        <a href="/join">Join</a>
+        <a href="https://registry.provenancelabel.org/dashboard">Member Login ↗</a>
+    </nav>
+
+    <div class="page-wrap">
+
+        <header class="w-hero">
+            <div class="hero-eyebrow">PL Writer</div>
+            <h1>Write it here, and the label shows how it was written.</h1>
+            <p class="hero-sub">PL Writer is a writing space that keeps a record of every edit as it happens: what was typed, what was pasted and from where, and what came from AI. When you're done, that record becomes a Provenance Label anyone can check.</p>
+            <div class="hero-actions">
+                <a href="https://writer.provenancelabel.org" class="btn">Open PL Writer ↗</a>
+                <a href="#educators" class="btn btn-ghost">For your class →</a>
+            </div>
+            <p class="made-with"><a href="#how-made">How this page was made ↓</a></p>
+        </header>
+
+        <figure class="shot shot-wide">
+            <img src="img/editor.svg" alt="The PL Writer editor: a document with one passage marked as AI, a panel on the right with text sent from Claude, and running totals of typed, pasted and AI text along the bottom.">
+            <figcaption>Write as you normally would. Text from your AI is marked AI automatically, and the totals along the bottom preview what your label will say.</figcaption>
+        </figure>
+
+        <div class="who">
+            <a href="#students">
+                <div class="who-title">Students</div>
+                <p>Show your work, not just your answer. Use AI openly and get credit for what's yours.</p>
+                <span class="who-go">For students →</span>
+            </a>
+            <a href="#educators">
+                <div class="who-title">Educators</div>
+                <p>See how an assignment was written, without AI detectors or surveillance.</p>
+                <span class="who-go">For educators →</span>
+            </a>
+            <a href="#parents">
+                <div class="who-title">Parents</div>
+                <p>Understand how your student's writing came together, and talk about AI with something real in front of you.</p>
+                <span class="who-go">For parents →</span>
+            </a>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2>How it works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Write in PL Writer</h3>
+                    <p>It's a plain, focused editor in your browser. Each edit is saved to a record as you go, timestamped by the server and chained so it can't be quietly rewritten later.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Bring your own AI, in the open</h3>
+                    <p>Connect the AI you already use. Today that's Claude, with ChatGPT and others on the way. Anything it writes that ends up in your text is counted as AI, with no one having to remember to say so.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Say where pastes came from</h3>
+                    <p>Paste something from outside and PL Writer asks: is this yours, a quote, or AI? A paste with no answer counts as AI.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Generate the label, or turn it in</h3>
+                    <p>The label is computed from the record, not estimated. It gets a permanent PL ID, and the exported file can be checked against it.</p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2>What the label shows</h2>
+        <div class="label-row">
+            <ul class="facts">
+                <li><strong>Human and AI</strong>Typed text and pastes the writer marked as their own or quoted count as human. Text from your connected AI, and pastes from AI or with no source given, count as AI.</li>
+                <li><strong>Where the text came from</strong>The same split broken down: typed, pasted (with its source) and AI session.</li>
+                <li><strong>How it was written</strong>Active writing time, the number of sessions, the dates it was written over, how many pastes there were, and how many AI replies were used in the text.</li>
+                <li><strong>Only what's in the final text</strong>A paste that was later deleted doesn't count against the writer.</li>
+                <li><strong>Counts, not content</strong>The label never shows the raw record or the AI conversation, only the numbers measured from them.</li>
+            </ul>
+            <figure>
+                <img src="img/label.svg" alt="An example PL Writer label: 91% human, 9% AI; typed 87%, pasted and quoted 4%, Claude AI session 9%; 6 hours 40 minutes over 9 sessions.">
+                <figcaption>An example label.</figcaption>
+            </figure>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- ── STUDENTS ── -->
+        <section class="aud" id="students">
+            <div class="aud-head"><h2>For students</h2></div>
+            <p class="aud-lede">You did the work. Now you can show it.</p>
+            <p>If you've ever worried that your writing would be flagged as AI, PL Writer gives you a record instead of an argument. The label shows the hours, the sessions and the drafting that went into the piece.</p>
+            <p>It also makes it safe to use AI the way your teacher allows. Talk ideas through with your AI, ask it for feedback, and the label reflects exactly how much of its text you kept. Nothing to hide, nothing to guess at.</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Open the assignment link</h3>
+                        <p>Your teacher sends a link. Open it and sign in, and your document for that assignment is waiting, with the instructions above it.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Write, over as many sessions as you need</h3>
+                        <p>Come back to the same document each time. Everything saves as you go.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Turn it in</h3>
+                        <p>One button. Your teacher gets the text exactly as you turned it in, with its label. Change your mind? Turn in again. The latest one counts.</p>
+                    </div>
+                </div>
+            </div>
+            <figure class="shot">
+                <img src="img/turn-in.svg" alt="A student's assignment document in PL Writer, with the assignment instructions above the title and a confirmation that it was turned in.">
+                <figcaption>The assignment's instructions sit above your writing. After you turn in, you'll see the label's PL ID.</figcaption>
+            </figure>
+            <p style="font-size:15px; color:var(--gray-dark);">Writing on your own, outside a class? PL Writer works the same way. Generate a label and share its link anywhere you'd like to show how a piece was made.</p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- ── EDUCATORS ── -->
+        <section class="aud" id="educators">
+            <div class="aud-head"><h2>For educators</h2></div>
+            <p class="aud-lede">Read the work. Know how it was written.</p>
+            <p>AI detectors work after the fact. They take a finished essay and estimate, from patterns in the text alone, how likely it is that a machine wrote it. That's a guess about a process nobody saw, and when it's wrong, a student who did their own work is left trying to prove a negative. PL Writer works the other way around: it's there while the writing happens. It doesn't have to infer anything, because it records each sentence as it's typed, each paste and where it came from, and each passage that came from AI, across every session. You're not reading a probability score. You're reading what happened.</p>
+            <p>You decide how AI fits your assignment. PL Writer just makes the answer visible: how much was typed, what was pasted and from where, and how much came from AI.</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Create a class and add your students</h3>
+                        <p>Name the class and paste in your students' emails. That's the roster.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Make an assignment and send the link</h3>
+                        <p>Give it a title, instructions and a due date. You get one link to send to the whole class, by email or in your LMS.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>See who's turned in</h3>
+                        <p>One row per student: On time, Late, or Not turned in, with any earlier turn-ins listed.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num"></div>
+                    <div class="step-content">
+                        <h3>Read each paper beside its label</h3>
+                        <p>The text is frozen at the moment it was turned in, and the label is checked against the record before you see it.</p>
+                    </div>
+                </div>
+            </div>
+            <figure class="shot shot-wide">
+                <img src="img/assignment.svg" alt="The professor's assignment page: the link to send, 5 of 7 students turned in, and a row per student marked On time, Late or Not turned in.">
+                <figcaption>An assignment at a glance.</figcaption>
+            </figure>
+            <figure class="shot shot-wide">
+                <img src="img/read.svg" alt="A turned-in paper on the left, and its Provenance Label on the right, marked as verified against the record.">
+                <figcaption>Each paper is shown beside its label. Turn-in labels are private to the student and you.</figcaption>
+            </figure>
+            <div class="notice">
+                <strong>Class pilots in 2027</strong>
+                In 2027 we're working with a small number of professors to run PL Writer on one real assignment. If you'd like to try it with a class, get in touch and we'll set it up with you.
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- ── PARENTS ── -->
+        <section class="aud" id="parents">
+            <div class="aud-head"><h2>For parents</h2></div>
+            <p class="aud-lede">A better conversation about AI and schoolwork.</p>
+            <p>"Did you use AI?" is a hard question to answer well, and a hard one to ask. A Provenance Label turns it into something you can look at together: how long the piece took, how many sittings, and how much of it your student wrote themselves.</p>
+            <p>PL Writer isn't spyware. Your student writes in it on purpose, nothing runs in the background on their device, and no one sees their drafts or AI conversation. When they share a label, you see the counts, the same thing their teacher sees.</p>
+            <ul class="facts" style="margin-top:20px;">
+                <li><strong>Ask to see the label</strong>Every label has a link. Your student can share it with you the way they'd share it with a teacher.</li>
+                <li><strong>Talk about the split, not just the score</strong>A high AI share isn't automatically bad, and a low one isn't automatically good. It depends on what the assignment allowed. The label gives you something concrete to talk about.</li>
+                <li><strong>Suggest it to their school</strong>If your student's teachers are wrestling with AI, PL Writer gives them a way to see how work was written without accusing anyone.</li>
+            </ul>
+        </section>
+
+        <hr class="section-divider">
+
+        <h2>What it doesn't do</h2>
+        <p>A label is only useful if you know its limits. Here are PL Writer's, plainly.</p>
+        <dl class="limits">
+            <div><dt>Not an AI detector</dt><dd>It doesn't analyze finished text or guess at its origin. It only reports what it recorded while the piece was written in PL Writer.</dd></div>
+            <div><dt>Retyping isn't caught</dt><dd>If someone retypes AI text from another window by hand, it reads as typed. The writing time and sessions on the label are the best check on that.</dd></div>
+            <div><dt>Only what's written here</dt><dd>Once the exported file is edited somewhere else, like Word or Google Docs, the label describes the version that left PL Writer, not the edited one.</dd></div>
+            <div><dt>Time is approximate</dt><dd>Pauses under 30 minutes count as writing time, because a record of edits can't tell thinking from a break.</dd></div>
+            <div><dt>Not a grade</dt><dd>The label is disclosure, not judgment. It says how something was written, not whether it's good.</dd></div>
+        </dl>
+
+        <hr class="section-divider">
+
+        <div class="cta-band">
+            <div>
+                <h3>Start writing</h3>
+                <p>Open PL Writer in your browser and sign in with your email. No install.</p>
+                <a href="https://writer.provenancelabel.org" class="btn">Open PL Writer ↗</a>
+            </div>
+            <div>
+                <h3>Bring it to your class</h3>
+                <p>Educators: run one assignment with PL Writer in 2027, and we'll help you set it up.</p>
+                <a href="/join" class="btn btn-ghost">Get in touch →</a>
+            </div>
+        </div>
+
+        <div class="notice" id="how-made" style="scroll-margin-top:80px; margin-top:48px;">
+            <strong>How this page was made</strong>
+            We should practice what we describe. This first draft was written primarily with Claude, to get it out quickly: we set the direction, supplied the facts and corrected what it got wrong, and Claude did most of the drafting. It will be re-edited by a human for flow, joy and soul, and we'll update this note when it has been.
+        </div>
+
+    </div>
+
+    <footer>
+        <span>Provenance Label v1.2 — CC BY 4.0 / MIT</span>
+        <span>
+            <a href="/writer">PL Writer</a> &nbsp;·&nbsp;
+            <a href="/spec">Spec</a> &nbsp;·&nbsp;
+            <a href="/install">Install</a> &nbsp;·&nbsp;
+            <a href="/embedded">Embedded Tools</a> &nbsp;·&nbsp;
+            <a href="/join">Join</a> &nbsp;·&nbsp;
+            <a href="https://github.com/provenancelabel/provenancelabel" target="_blank">GitHub</a>
+        </span>
+    </footer>
+
+</body>
+</html>

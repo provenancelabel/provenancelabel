@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Georgia, serif">
+  <!-- DRAFT IMAGE: replace with a screenshot of the professor's assignment page in the registry dashboard, 1200×750 -->
+  <rect width="1200" height="750" fill="#fafaf8"/>
+  <rect x="0.5" y="0.5" width="1199" height="749" fill="none" stroke="#d4cfc8"/>
+  <rect width="1200" height="44" fill="#f0ede8"/>
+  <circle cx="24" cy="22" r="6" fill="#d4cfc8"/><circle cx="44" cy="22" r="6" fill="#d4cfc8"/><circle cx="64" cy="22" r="6" fill="#d4cfc8"/>
+  <rect x="200" y="11" width="800" height="22" rx="11" fill="#fafaf8" stroke="#d4cfc8"/>
+  <text x="600" y="27" font-family="Courier New, monospace" font-size="13" fill="#6b6560" text-anchor="middle">registry.provenancelabel.org/dashboard</text>
+  <text x="190" y="96" font-family="Courier New, monospace" font-size="13" fill="#c8481a">← EDU 710 · Research Writing</text>
+  <text x="190" y="140" font-family="Courier New, monospace" font-size="30" fill="#1a1a1a">Essay 2: Memory and evidence</text>
+  <text x="190" y="170" font-size="16" fill="#6b6560">Due Oct 20, 11:59 PM</text>
+  <rect x="190" y="192" width="820" height="42" fill="#f0ede8" stroke="#d4cfc8"/>
+  <text x="206" y="218" font-family="Courier New, monospace" font-size="13" fill="#1a1a1a">writer.provenancelabel.org/?assignment=k7Qm2x</text>
+  <text x="994" y="218" font-family="Courier New, monospace" font-size="12" fill="#c8481a" text-anchor="end" letter-spacing="1">COPY LINK</text>
+  <text x="190" y="280" font-family="Courier New, monospace" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#c8481a">STUDENTS · 5 OF 7 TURNED IN</text>
+  <g font-size="16" fill="#1a1a1a">
+    <line x1="190" x2="1010" y1="296" y2="296" stroke="#d4cfc8"/>
+    <text x="190" y="330">Avery Lin</text><text x="560" y="330" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Oct 19, 9:04 PM</text><text x="800" y="330" font-family="Courier New, monospace" font-size="13" fill="#2a7a4b">On time</text><text x="1010" y="330" font-family="Courier New, monospace" font-size="13" fill="#c8481a" text-anchor="end">Read →</text>
+    <line x1="190" x2="1010" y1="350" y2="350" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="384">Jordan Ellis</text><text x="560" y="384" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Oct 20, 11:41 PM</text><text x="800" y="384" font-family="Courier New, monospace" font-size="13" fill="#2a7a4b">On time</text><text x="1010" y="384" font-family="Courier New, monospace" font-size="13" fill="#c8481a" text-anchor="end">Read →</text>
+    <line x1="190" x2="1010" y1="404" y2="404" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="438">Sam Okafor</text><text x="560" y="438" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Oct 18, 4:15 PM · 2 earlier</text><text x="800" y="438" font-family="Courier New, monospace" font-size="13" fill="#2a7a4b">On time</text><text x="1010" y="438" font-family="Courier New, monospace" font-size="13" fill="#c8481a" text-anchor="end">Read →</text>
+    <line x1="190" x2="1010" y1="458" y2="458" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="492">Riley Park</text><text x="560" y="492" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Oct 21, 8:30 AM</text><text x="800" y="492" font-family="Courier New, monospace" font-size="13" fill="#c8481a">Late</text><text x="1010" y="492" font-family="Courier New, monospace" font-size="13" fill="#c8481a" text-anchor="end">Read →</text>
+    <line x1="190" x2="1010" y1="512" y2="512" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="546">Morgan Diaz</text><text x="560" y="546" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Oct 20, 6:02 PM</text><text x="800" y="546" font-family="Courier New, monospace" font-size="13" fill="#2a7a4b">On time</text><text x="1010" y="546" font-family="Courier New, monospace" font-size="13" fill="#c8481a" text-anchor="end">Read →</text>
+    <line x1="190" x2="1010" y1="566" y2="566" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="600" fill="#6b6560">casey.n@example.edu</text><text x="800" y="600" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Not turned in</text>
+    <line x1="190" x2="1010" y1="620" y2="620" stroke="#f0ede8" stroke-width="2"/>
+    <text x="190" y="654" fill="#6b6560">Taylor Brooks</text><text x="800" y="654" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Not turned in</text>
+  </g>
+  <rect x="966" y="704" width="210" height="30" fill="#c8481a"/>
+  <text x="1071" y="724" font-family="Courier New, monospace" font-size="12" fill="#fafaf8" text-anchor="middle" letter-spacing="1">DRAFT · assignment.png</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Georgia, serif">
+  <!-- DRAFT IMAGE: replace with a screenshot of PL Writer (editor + text sent from Claude), 1200×750 -->
+  <rect width="1200" height="750" fill="#fafaf8"/>
+  <rect x="0.5" y="0.5" width="1199" height="749" fill="none" stroke="#d4cfc8"/>
+  <!-- browser bar -->
+  <rect width="1200" height="44" fill="#f0ede8"/>
+  <circle cx="24" cy="22" r="6" fill="#d4cfc8"/><circle cx="44" cy="22" r="6" fill="#d4cfc8"/><circle cx="64" cy="22" r="6" fill="#d4cfc8"/>
+  <rect x="200" y="11" width="800" height="22" rx="11" fill="#fafaf8" stroke="#d4cfc8"/>
+  <text x="600" y="27" font-family="Courier New, monospace" font-size="13" fill="#6b6560" text-anchor="middle">writer.provenancelabel.org</text>
+  <!-- app top bar -->
+  <line x1="0" y1="96" x2="1200" y2="96" stroke="#d4cfc8"/>
+  <text x="32" y="76" font-family="Courier New, monospace" font-size="14" font-weight="bold" letter-spacing="1.5" fill="#1a1a1a">PL WRITER</text>
+  <text x="620" y="76" font-family="Courier New, monospace" font-size="13" fill="#6b6560">Saved · recording</text>
+  <rect x="770" y="58" width="130" height="28" fill="#1a1a1a"/>
+  <text x="835" y="77" font-family="Courier New, monospace" font-size="12" fill="#fafaf8" text-anchor="middle" letter-spacing="1">GENERATE LABEL</text>
+  <!-- document -->
+  <text x="96" y="160" font-size="34" fill="#1a1a1a">What the river remembers</text>
+  <g fill="#d4cfc8">
+    <rect x="96" y="196" width="700" height="11" rx="2"/><rect x="96" y="222" width="680" height="11" rx="2"/>
+    <rect x="96" y="248" width="694" height="11" rx="2"/><rect x="96" y="274" width="430" height="11" rx="2"/>
+    <rect x="96" y="318" width="702" height="11" rx="2"/><rect x="96" y="344" width="660" height="11" rx="2"/>
+  </g>
+  <!-- AI-origin passage -->
+  <rect x="90" y="362" width="716" height="56" fill="#f0e6e0"/>
+  <g fill="#c8481a" opacity="0.55">
+    <rect x="96" y="370" width="690" height="11" rx="2"/><rect x="96" y="396" width="520" height="11" rx="2"/>
+  </g>
+  <g fill="#d4cfc8">
+    <rect x="96" y="440" width="698" height="11" rx="2"/><rect x="96" y="466" width="672" height="11" rx="2"/>
+    <rect x="96" y="492" width="540" height="11" rx="2"/>
+  </g>
+  <rect x="640" y="488" width="2" height="20" fill="#1a1a1a"/>
+  <!-- connected AI panel -->
+  <line x1="860" y1="96" x2="860" y2="690" stroke="#d4cfc8"/>
+  <text x="884" y="130" font-family="Courier New, monospace" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#c8481a">FROM YOUR CLAUDE</text>
+  <rect x="884" y="150" width="290" height="70" fill="#f0ede8"/>
+  <text x="898" y="176" font-size="15" fill="#1a1a1a">Sent from your Claude</text>
+  <text x="898" y="198" font-size="15" fill="#1a1a1a">conversation · 2:14 PM</text>
+  <rect x="884" y="236" width="290" height="120" fill="none" stroke="#d4cfc8"/>
+  <g fill="#d4cfc8"><rect x="898" y="256" width="250" height="9" rx="2"/><rect x="898" y="276" width="260" height="9" rx="2"/><rect x="898" y="296" width="200" height="9" rx="2"/></g>
+  <text x="898" y="336" font-family="Courier New, monospace" font-size="12" fill="#c8481a">Labeled AI if used →</text>
+  <!-- footer totals -->
+  <rect x="0" y="690" width="1200" height="60" fill="#f0ede8"/>
+  <text x="32" y="726" font-family="Courier New, monospace" font-size="14" fill="#1a1a1a">812 words   ·   Typed 744   ·   Pasted 1 (quoted)   ·   AI 68   ·   Removed 210</text>
+  <!-- draft tag -->
+  <rect x="980" y="704" width="196" height="30" fill="#c8481a"/>
+  <text x="1078" y="724" font-family="Courier New, monospace" font-size="12" fill="#fafaf8" text-anchor="middle" letter-spacing="1">DRAFT · editor.png</text>
+</svg>
