@@ -83,8 +83,39 @@
       a.cls(3600, 'cur', 'gone');
       a.on(3900, 'call');
       a.dur(8500);
+    },
+
+    // 4 · AI: the student's own AI sends a line; it waits; Insert labels it AI.
+    function (a) {
+      a.start(700, 720);
+      a.on(300, 'chat');
+      a.type(1000, 'ai1', 'The river forgets its banks each spring;', 1300);
+      a.type(2400, 'ai2', 'the doorframe never did.', 800);
+      a.move(3400, 215, 571, 700); a.click(4200);
+      a.text(4250, 'send', 'SENT TO PL WRITER \u2713');
+      a.off(5000, 'chat'); a.off(5300, 'idle'); a.on(5400, 'card');
+      a.on(5900, 'n1');
+      a.move(7000, 942, 289, 800); a.click(7900);
+      a.text(7950, 'ins', 'INSERTED \u2713');
+      a.off(8000, 'n1');
+      a.on(8000, 'aihi'); a.on(8000, 'aitext'); a.on(8000, 'aitag');
+      a.text(8000, 'ai', '11'); a.text(8000, 'total', '255');
+      a.cls(8400, 'cur', 'gone');
+      a.on(8600, 'n2');
+      a.dur(13500);
     }
   ];
+
+  // Size each note's dark card to fit its text.
+  function sizeNotes(svg) {
+    [].forEach.call(svg.querySelectorAll('.note'), function (n) {
+      var b = n.querySelector('.note-text').getBBox();
+      var card = n.querySelector('.note-card'), bar = n.querySelector('.note-bar');
+      var x = b.x - 18, y = b.y - 12, w = b.width + 36, h = b.height + 24;
+      card.setAttribute('x', x); card.setAttribute('y', y); card.setAttribute('width', w); card.setAttribute('height', h);
+      bar.setAttribute('x', x); bar.setAttribute('y', y); bar.setAttribute('width', 4); bar.setAttribute('height', h);
+    });
+  }
 
   // ── Timeline builder ─────────────────────────────────────────────────────
   function build(svg) {
@@ -150,6 +181,7 @@
   function load(i, instant) {
     var svg = scenes[i];
     svg.replaceChildren.apply(svg, [].slice.call(svg._tpl.cloneNode(true).childNodes));
+    sizeNotes(svg);
     var b = build(svg);
     SCRIPTS[i](b.a);
     run = { i: i, tl: b.done(), t: 0, k: 0 };
