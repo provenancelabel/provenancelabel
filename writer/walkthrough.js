@@ -103,6 +103,41 @@
       a.cls(8400, 'cur', 'gone');
       a.on(8600, 'n2');
       a.dur(13500);
+    },
+
+    // 5 · Label: Turn in first shows what the label will read.
+    function (a) {
+      a.start(600, 700);
+      a.move(300, 1116, 72, 900); a.click(1300);
+      a.on(1450, 'dim'); a.on(1500, 'dlg');
+      a.on(2200, 'bar'); a.on(2400, 'split');
+      a.on(3600, 'call');
+      a.move(4400, 419, 459, 800);
+      a.dur(9000);
+    },
+
+    // 6 · Turn in: confirm, see the label, and the top bar says Turned in.
+    function (a) {
+      a.start(419, 459);
+      a.click(700);
+      a.off(900, 'ask'); a.on(1000, 'done');
+      a.move(4200, 586, 503, 600); a.click(4900);
+      a.off(5100, 'dlg'); a.off(5100, 'dim'); a.off(5100, 'topa');
+      a.on(5300, 'topb'); a.text(5300, 'tbtn', 'TURN IN AGAIN');
+      a.cls(5500, 'cur', 'gone');
+      a.on(5900, 'call');
+      a.dur(11000);
+    },
+
+    // 7 · Read: the professor opens a paper; its label is checked, then Verified.
+    function (a) {
+      a.start(640, 700);
+      a.move(300, 985, 285, 900); a.click(1300);
+      a.off(1500, 'list'); a.on(1800, 'reader'); a.on(1800, 'chk');
+      a.cls(1900, 'cur', 'gone');
+      a.off(3200, 'chk'); a.on(3300, 'ver');
+      a.on(3900, 'call');
+      a.dur(10000);
     }
   ];
 
