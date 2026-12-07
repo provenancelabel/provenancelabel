@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WD9E1JFW5M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WD9E1JFW5M');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect Claude to PL Writer — Provenance Label</title>
+    <meta name="description" content="How to add the PL Writer connector to Claude, so passages from your own Claude arrive beside your draft and are labeled AI when you use them. For students and educators.">
+    <link rel="canonical" href="https://provenancelabel.org/writer/connect/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Provenance Label">
+    <meta property="og:url" content="https://provenancelabel.org/writer/connect/">
+    <meta property="og:title" content="Connect Claude to PL Writer">
+    <meta property="og:description" content="Add the PL Writer connector to Claude in about two minutes. Passages your Claude sends arrive beside your draft, and anything you insert is labeled AI.">
+    <meta property="og:image" content="https://provenancelabel.org/writer/img/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../../shared.css">
+    <style>
+        .c-hero { padding: 8px 0 32px; }
+        .c-hero h1 { font-size: 40px; max-width: 640px; margin-bottom: 20px; }
+        .c-hero .hero-sub { max-width: 620px; }
+
+        .needs { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--gray-mid); margin: 20px 0 8px; }
+        .needs div { padding: 20px 24px; border-right: 1px solid var(--gray-mid); }
+        .needs div:last-child { border-right: none; }
+        .needs h3 { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+        .needs p { font-size: 15px; color: var(--gray-dark); margin: 0; line-height: 1.5; }
+
+        .url-box { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; padding: 14px 16px; background: var(--black); border-radius: 3px; }
+        .url-box code { flex: 1; background: none; color: #e8e4de; font-size: 15px; padding: 0; word-break: break-all; }
+        .url-box button { font-family: var(--mono); font-size: 12px; padding: 6px 12px; background: none; color: #e8e4de; border: 1px solid #6b6560; border-radius: 3px; cursor: pointer; }
+        .url-box button:hover { border-color: #e8e4de; }
+
+        .ui { font-family: var(--mono); font-size: 13px; background: var(--gray-light); padding: 1px 6px; border-radius: 2px; color: var(--black); white-space: nowrap; }
+
+        .lights { list-style: none; margin: 16px 0 24px; }
+        .lights li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--gray-light); font-size: 15px; color: var(--gray-dark); line-height: 1.5; }
+        .lights li:last-child { border-bottom: none; }
+        .lights strong { color: var(--black); font-weight: normal; font-family: var(--mono); font-size: 13px; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; background: #b9b6b0; }
+        .dot.on { background: #2f8a4c; }
+        .dot.away { background: #d9a23a; }
+
+        .qa { margin: 16px 0 8px; }
+        .qa h3 { font-size: 15px; margin: 22px 0 6px; }
+        .qa p { font-size: 15px; color: var(--gray-dark); margin: 0; }
+
+        .tell { border-left: 3px solid var(--accent); padding: 4px 0 4px 20px; margin: 16px 0 8px; font-size: 15px; color: var(--black); }
+        .tell p { margin: 0 0 10px; }
+        .tell p:last-child { margin: 0; }
+
+        .made-with { font-family: var(--mono); font-size: 12px; color: var(--gray-dark); line-height: 1.6; }
+
+        @media (max-width: 700px) {
+            .c-hero h1 { font-size: 32px; }
+            .needs { grid-template-columns: 1fr; }
+            .needs div { border-right: none; border-bottom: 1px solid var(--gray-mid); }
+            .needs div:last-child { border-bottom: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo"><img src="/graphics/pl-logo-circle-boarder.png" alt="" class="logo-mark">PROVENANCE LABEL</a>
+        <a href="/writer" class="active">PL Writer</a>
+        <a href="/spec">Spec</a>
+        <a href="/start">Get Started</a>
+        <a href="/join">Join</a>
+        <a href="https://registry.provenancelabel.org/dashboard">Member Login ↗</a>
+    </nav>
+
+    <div class="page-wrap">
+
+        <header class="c-hero">
+            <div class="hero-eyebrow">PL Writer · Setup</div>
+            <h1>Connect Claude to PL Writer</h1>
+            <p class="hero-sub">Keep using Claude in its own app. When you ask it to, Claude sends a passage to PL Writer, where it waits beside your draft. Nothing goes into your writing until you click Insert, and whatever you insert is labeled AI on your Provenance Label. Setup takes about two minutes, once.</p>
+        </header>
+
+        <div class="needs">
+            <div>
+                <h3>A PL Writer account</h3>
+                <p>Sign in at <a href="https://writer.provenancelabel.org">writer.provenancelabel.org</a> with your email. In a class pilot, we set up student accounts from the professor's roster.</p>
+            </div>
+            <div>
+                <h3>A Claude account</h3>
+                <p>Any plan works, including Free, which allows one custom connector. Set it up on <a href="https://claude.ai">claude.ai</a> in a browser; it then works in Claude's desktop and phone apps too.</p>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2>Add the connector</h2>
+        <p>This is the address you'll paste into Claude:</p>
+        <div class="url-box">
+            <code id="mcp-url">https://registry.provenancelabel.org/mcp</code>
+            <button type="button" id="copy-url">Copy</button>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Open Claude's connector settings</h3>
+                    <p>On claude.ai, go to <span class="ui">Customize</span> → <span class="ui">Connectors</span>.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Add a custom connector</h3>
+                    <p>Click <span class="ui">+ Add</span>, then <span class="ui">Add custom connector</span>. Paste the address above and click <span class="ui">Continue</span>. Name it <em>PL Writer</em> if Claude asks.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Keep the sign-in method Claude detects</h3>
+                    <p>It should read <span class="ui">OAuth</span>. If Claude asks which OAuth client to use, choose <span class="ui">Automatic registration (DCR)</span>. Then click <span class="ui">Add</span>.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Click Connect and sign in to PL Writer</h3>
+                    <p>A PL Writer page opens. Enter the email you use for PL Writer, and we'll email you a link. Open it <em>in the same browser</em> within 15 minutes, check that it's what you expect, and click <span class="ui">Allow</span>. You're sent back to Claude.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num"></div>
+                <div class="step-content">
+                    <h3>Check it worked</h3>
+                    <p>In a new Claude chat, ask: <em>"Check my PL Writer connection."</em> Claude should answer with your name and the document it will send to.</p>
+                </div>
+            </div>
+        </div>
+
+        <p style="font-size:15px; color:var(--gray-dark);"><strong style="color:var(--black);">School or work Claude account (Team or Enterprise)?</strong> Only an Owner can add a custom connector there: <span class="ui">Organization settings</span> → <span class="ui">Connectors</span> → <span class="ui">Add</span> → <span class="ui">Custom</span> → <span class="ui">Web</span>, with the same address. After that, each person goes to <span class="ui">Customize</span> → <span class="ui">Connectors</span>, finds PL Writer, and clicks <span class="ui">Connect</span> to sign in with their own PL Writer email.</p>
+
+        <hr class="section-divider">
+
+        <h2>Using it</h2>
+        <p>Open your document in PL Writer, and talk to Claude as you normally would. When you want a passage in PL Writer, say so: <em>"Send that to PL Writer."</em> Claude can also read your saved draft when you ask for feedback.</p>
+        <p>If Claude doesn't seem to use PL Writer in a chat, click <span class="ui">+</span> in the chat box, open <span class="ui">Connectors</span>, and make sure PL Writer is switched on.</p>
+
+        <h3 style="margin-top:28px;">The light in PL Writer's Claude panel</h3>
+        <ul class="lights">
+            <li><span class="dot on"></span><span><strong>Claude connected · sending here.</strong> Passages Claude sends will appear beside this document.</span></li>
+            <li><span class="dot away"></span><span><strong>Claude is sending to "…".</strong> You opened another document more recently, maybe in another tab. Click <span class="ui">Send here instead</span> to switch.</span></li>
+            <li><span class="dot"></span><span><strong>Claude not connected.</strong> The connector isn't set up for this account, or its sign-in has ended. Follow the steps above, or click <span class="ui">Connect</span> again in Claude.</span></li>
+        </ul>
+        <p style="font-size:15px; color:var(--gray-dark);">Passages go to the document you most recently opened in PL Writer.</p>
+
+        <hr class="section-divider">
+
+        <h2>What Claude can and can't do</h2>
+        <div class="qa">
+            <h3>It can read your documents and send passages</h3>
+            <p>Claude can list your PL Writer documents, read a saved draft, and send passages to the panel beside it. That's all.</p>
+            <h3>It can't change your draft</h3>
+            <p>A passage waits in the panel until you click Insert. If you don't, nothing changes and nothing counts.</p>
+            <h3>Inserted text is labeled AI, automatically</h3>
+            <p>What you type is labeled human. What you insert from Claude is labeled AI, and the label shows the split. That's the point: you can use AI the way your class allows, openly.</p>
+            <h3>PL Writer never sees your conversation</h3>
+            <p>Your chat with Claude stays in Claude. PL Writer receives only the passages Claude sends, and the label shows counts, never the text of your conversation.</p>
+        </div>
+
+        <hr class="section-divider">
+
+        <section id="educators">
+            <h2>For educators: what to tell your students</h2>
+            <p>Paste this into your assignment or course page, and adjust the AI rules to fit your class.</p>
+            <div class="tell">
+                <p>We're writing this assignment in PL Writer, which records how your writing comes together and produces a Provenance Label when you turn it in.</p>
+                <p>If you use Claude, connect it to PL Writer first: provenancelabel.org/writer/connect. Anything you insert from Claude will be labeled AI. That's expected; just stay within this assignment's AI rules.</p>
+            </div>
+            <p style="font-size:15px; color:var(--gray-dark);">Only Claude connects today. ChatGPT and other AIs are on the way. Until then, students who use another AI can paste its text and answer "AI" when PL Writer asks where it came from.</p>
+        </section>
+
+        <hr class="section-divider">
+
+        <h2>If something goes wrong</h2>
+        <div class="qa">
+            <h3>"This sign-in has expired" or "Link expired"</h3>
+            <p>The emailed link works once, for 15 minutes, in the browser where you clicked Connect. Go back to Claude and click Connect again.</p>
+            <h3>No email arrived</h3>
+            <p>Check spam, and make sure you entered the email your PL Writer account uses. For a class pilot, ask your professor which email is on the roster.</p>
+            <h3>Claude Free says you already have a custom connector</h3>
+            <p>Free allows one. Remove the other one in <span class="ui">Customize</span> → <span class="ui">Connectors</span>, or use a paid plan.</p>
+            <h3>It worked before, and now it asks you to sign in again</h3>
+            <p>A connection ends after 30 days without use. Click Connect in Claude and sign in again.</p>
+            <h3>A passage didn't show up</h3>
+            <p>Look at the light in PL Writer's Claude panel. If it's amber, the passage went to another document: open that one, or click <span class="ui">Send here instead</span> and ask Claude to send it again.</p>
+            <h3>Removing the connector</h3>
+            <p>In Claude, <span class="ui">Customize</span> → <span class="ui">Connectors</span>, choose PL Writer, open the <span class="ui">⋯</span> menu and click <span class="ui">Remove</span>. Your PL Writer documents and labels aren't affected.</p>
+        </div>
+
+        <hr class="section-divider">
+
+        <p class="made-with">How this page was made: drafted primarily with Claude, from the connector's code and Claude's own help pages. A person will review it, and we'll update this note when they have. Claude's menus can change; if a step doesn't match what you see, <a href="/join">tell us</a>.</p>
+
+    </div>
+
+    <footer>
+        <span>Provenance Label v1.2 — CC BY 4.0 / MIT</span>
+        <span>
+            <a href="/writer">PL Writer</a> &nbsp;·&nbsp;
+            <a href="/spec">Spec</a> &nbsp;·&nbsp;
+            <a href="/install">Install</a> &nbsp;·&nbsp;
+            <a href="/embedded">Embedded Tools</a> &nbsp;·&nbsp;
+            <a href="/join">Join</a> &nbsp;·&nbsp;
+            <a href="https://github.com/provenancelabel/provenancelabel" target="_blank">GitHub</a>
+        </span>
+    </footer>
+
+    <script>
+        document.getElementById('copy-url').addEventListener('click', async (e) => {
+            const button = e.currentTarget;
+            try {
+                await navigator.clipboard.writeText(document.getElementById('mcp-url').textContent);
+                button.textContent = 'Copied';
+            } catch {
+                button.textContent = 'Select and copy';
+            }
+            setTimeout(() => { button.textContent = 'Copy'; }, 1500);
+        });
+    </script>
+
+</body>
+</html>
